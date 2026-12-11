@@ -1,5 +1,22 @@
 # Alacritty Tweak Tool — Changelog
 
+## 2026.12.11 — A Kiro icon of its own
+
+### What Changed
+- The app has its own icon: a white `>_` prompt with two sliders, on an orange disc. It borrowed the `Alacritty`
+  icon before, so the menu showed it as Alacritty itself.
+  Alacritty-, Fish- and Fastfetch-tweak-tool now share one icon family, also in the Calamares install slideshow.
+
+### Technical Details
+- `Icon=alacritty-tweak-tool` in the desktop entry and its template `po/alacritty-tweak-tool.desktop.in`, so `po/make-mo.sh`
+  keeps it. Surfn Kiro (flat disc) and neo-candy (candy line) ship their own version under that name; the app
+  ships the flat Surfn one in hicolor as the fallback for every other icon theme.
+
+### Files Modified
+- `usr/share/applications/alacritty-tweak-tool.desktop`
+- `po/alacritty-tweak-tool.desktop.in`
+- `usr/share/icons/hicolor/scalable/apps/alacritty-tweak-tool.svg` (new)
+
 ## 2026.10.31 — gettext translations
 
 ### What Changed
